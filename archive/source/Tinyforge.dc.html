@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tinyforge logo</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 480px; height: 480px; box-sizing: border-box; background: #1E1E24; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; font-family: 'Outfit', sans-serif">
+<svg width="150" height="150" viewBox="0 0 120 120" role="img" aria-label="Tinyforge mark">
+<path d="M66 18 L70 30 L82 34 L70 38 L66 50 L62 38 L50 34 L62 30 Z" fill="#FF8C42"></path>
+<circle cx="88" cy="20" r="3" fill="#FFB27A"></circle>
+<circle cx="44" cy="22" r="2.5" fill="#FFB27A"></circle>
+<path d="M22 58 H92 C92 68 84 72 74 72 V80 H84 V92 H36 V80 H46 V72 C34 72 26 66 22 58 Z" fill="#F2F2F2"></path>
+<path d="M92 58 H102 L92 64 Z" fill="#F2F2F2"></path>
+</svg>
+<div style="font-size: 46px; color: #F2F2F2; letter-spacing: -0.5px"><span style="font-weight: 400">tiny</span><span style="font-weight: 800; color: #FF8C42">forge</span></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":480,"height":480}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

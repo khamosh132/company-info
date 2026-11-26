@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ember and Oak logo</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 480px; height: 480px; box-sizing: border-box; background: #1F3A2E; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; font-family: 'Playfair Display', serif">
+<svg width="150" height="150" viewBox="0 0 120 120" role="img" aria-label="Ember and Oak mark">
+<circle cx="60" cy="60" r="54" fill="none" stroke="#D9C9A3" stroke-width="2"></circle>
+<path d="M44 92 C22 74 26 46 44 30 C46 48 54 54 54 70 C54 80 50 88 44 92 Z" fill="#8DB580"></path>
+<path d="M44 92 C40 74 42 54 44 30" fill="none" stroke="#1F3A2E" stroke-width="2"></path>
+<path d="M76 92 C62 88 58 74 66 62 C68 70 72 70 72 62 C72 52 78 44 80 36 C88 48 98 62 94 76 C92 86 84 92 76 92 Z" fill="#E8743B"></path>
+<path d="M77 88 C70 84 70 76 75 70 C77 76 81 76 82 70 C88 76 86 86 77 88 Z" fill="#F6C177"></path>
+</svg>
+<div style="font-size: 46px; font-weight: 600; color: #F4ECD8">Ember <span style="font-style: italic; font-weight: 500; color: #E8743B">&amp;</span> Oak</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":480,"height":480}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

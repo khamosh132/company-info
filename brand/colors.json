@@ -1,0 +1,12 @@
+{
+  "navy": "#141B3A",
+  "orange": "#FF7A12",
+  "blue": "#1E88FF",
+  "light": "#F5F6FA",
+  "dark": "#0A0F22",
+  "white": "#FFFFFF",
+  "gradients": {
+    "orange": ["#FF5A00", "#FFA81F"],
+    "blue": ["#3BB8FF", "#1D5FFF"]
+  }
+}

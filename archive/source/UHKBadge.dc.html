@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>UHK Studios badge</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@900&family=Montserrat:wght@600;700&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 512px; height: 512px; font-family: 'Exo 2', sans-serif">
+<svg width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="UHK Studios logo">
+<defs>
+<linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1FC8F0"></stop><stop offset="0.5" stop-color="#2B3FE0"></stop><stop offset="1" stop-color="#7A1FD6"></stop></linearGradient>
+<linearGradient id="rimCool" x1="0" y1="0" x2="1" y2="0.4"><stop offset="0" stop-color="#22D3EE"></stop><stop offset="0.5" stop-color="#3B5BFF"></stop><stop offset="1" stop-color="#D946EF"></stop></linearGradient>
+<linearGradient id="rimWarm" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2563EB"></stop><stop offset="0.6" stop-color="#3B5BFF"></stop><stop offset="1" stop-color="#FF8A00"></stop></linearGradient>
+<linearGradient id="rimOB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF8A00"></stop><stop offset="1" stop-color="#22B8FF"></stop></linearGradient>
+<linearGradient id="ringG" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FF3D0A"></stop><stop offset="0.45" stop-color="#FFB000"></stop><stop offset="0.6" stop-color="#22B8FF"></stop><stop offset="1" stop-color="#1D4ED8"></stop></linearGradient>
+<linearGradient id="topG" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FF3D0A"></stop><stop offset="0.55" stop-color="#FF8A00"></stop><stop offset="1" stop-color="#FFD400"></stop></linearGradient>
+<linearGradient id="botG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22E1FF"></stop><stop offset="0.6" stop-color="#1D7BFF"></stop><stop offset="1" stop-color="#4338CA"></stop></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#FFFFFF"></stop><stop offset="0.5" stop-color="#E3E7F3"></stop><stop offset="1" stop-color="#8E99C4"></stop></linearGradient>
+<pattern id="stripes" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><rect width="36" height="36" fill="#1A2450"></rect><rect width="2" height="36" fill="#26336B"></rect></pattern>
+<linearGradient id="topP" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FF5A00"></stop><stop offset="1" stop-color="#FFA81F"></stop></linearGradient>
+<linearGradient id="botP" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3BB8FF"></stop><stop offset="1" stop-color="#1D5FFF"></stop></linearGradient>
+<filter id="soft2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#141B3A" flood-opacity="0.2"></feDropShadow></filter>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7" result="b"></feGaussianBlur><feMerge><feMergeNode in="b"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter>
+</defs>
+<rect x="0" y="0" width="512" height="512" fill="{{ bgFill }}"></rect>
+<rect x="18" y="18" width="476" height="476" rx="100" fill="none" stroke="{{ frameStroke }}" stroke-width="8" opacity="{{ frameOp }}" filter="{{ frameFilter }}"></rect>
+<circle cx="256" cy="236" r="168" fill="none" stroke="url(#ringG)" stroke-width="8" opacity="{{ ringOp }}" filter="url(#glow)"></circle>
+<g transform="{{ markTransform }}">
+<g opacity="{{ depthOp }}">
+<path d="M116 165 L256 92 L384 161 L359 177 L256 124 L147 179 Z" fill="#5A1400"></path>
+<path d="M149 318 L188 300 L256 336 L359 288 L384 308 L256 371 Z" fill="#0F1A5A"></path>
+<text x="262" y="308" text-anchor="middle" font-family="'Exo 2', sans-serif" font-weight="900" font-size="190" textLength="386" lengthAdjust="spacingAndGlyphs" fill="#060A1C">UHK</text>
+</g>
+<path d="M116 157 L256 84 L384 153 L359 169 L256 116 L147 171 Z" fill="{{ topFill }}" stroke="{{ topStroke }}" stroke-width="4" stroke-linejoin="round" filter="{{ markFilter }}"></path>
+<path d="M149 310 L188 292 L256 328 L359 280 L384 300 L256 363 Z" fill="{{ botFill }}" stroke="{{ botStroke }}" stroke-width="4" stroke-linejoin="round" filter="{{ markFilter }}"></path>
+<text x="256" y="300" text-anchor="middle" font-family="'Exo 2', sans-serif" font-weight="900" font-size="190" textLength="386" lengthAdjust="spacingAndGlyphs" fill="{{ txtFill }}" stroke="{{ txtStroke }}" stroke-width="{{ txtStrokeW }}" stroke-linejoin="round" filter="{{ txtFilter }}">UHK</text>
+</g>
+<g opacity="{{ studiosOp }}">
+<rect x="70" y="{{ lineY }}" width="44" height="{{ lineH }}" rx="2" fill="{{ lineLeft }}" opacity="{{ linesOp }}"></rect>
+<rect x="398" y="{{ lineY }}" width="44" height="{{ lineH }}" rx="2" fill="{{ lineRight }}" opacity="{{ linesOp }}"></rect>
+<text x="262" y="{{ studiosY }}" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="{{ studiosW }}" font-size="34" letter-spacing="13" fill="{{ studiosFill }}">STUDIOS</text>
+</g>
+</svg>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"bg":{"editor":"enum","options":["dark","light","gradient","navy"],"default":"dark"},"letters":{"editor":"enum","options":["white","metal","navy","outline"],"default":"metal"},"chevrons":{"editor":"enum","options":["gradient","solid","outline","orange-white"],"default":"gradient"},"frame":{"editor":"enum","options":["none","cool","warm","orange-blue"],"default":"cool"},"ring":{"editor":"boolean","default":false},"glow":{"editor":"boolean","default":true},"depth":{"editor":"boolean","default":false},"studios":{"editor":"boolean","default":true},"lines":{"editor":"boolean","default":true},"polish":{"editor":"boolean","default":false},"$preview":{"width":512,"height":512}}'>
+class Component extends DCLogic {
+renderVals() {
+const p = this.props;
+const bg = p.bg ?? 'dark';
+const letters = p.letters ?? 'metal';
+const chev = p.chevrons ?? 'gradient';
+const frame = p.frame ?? 'cool';
+const ring = p.ring ?? false;
+const glow = p.glow ?? true;
+const depth = p.depth ?? false;
+const studios = p.studios ?? true;
+const lines = p.lines ?? true;
+const polish = p.polish ?? false;
+const light = bg === 'light';
+const bgFill = { dark: '#0A0F22', light: '#F5F6FA', gradient: 'url(#bgGrad)', navy: 'url(#stripes)' }[bg];
+const frameStroke = { none: 'none', cool: 'url(#rimCool)', warm: 'url(#rimWarm)', 'orange-blue': 'url(#rimOB)' }[frame];
+const outline = letters === 'outline';
+const txtFill = { white: '#FFFFFF', metal: 'url(#metal)', navy: '#141B3A', outline: 'none' }[letters];
+const txtStroke = outline ? '#FFFFFF' : (letters === 'metal' ? '#C9D0EA' : 'none');
+const chevOutline = chev === 'outline';
+const topFill = chevOutline ? 'none' : (chev === 'gradient' ? 'url(#topG)' : (polish ? 'url(#topP)' : '#FF7A12'));
+const botFill = chevOutline ? 'none' : (chev === 'gradient' ? 'url(#botG)' : (chev === 'orange-white' ? '#FFFFFF' : (polish ? 'url(#botP)' : '#1E88FF')));
+let markTransform = 'translate(0,0)';
+if (ring) markTransform = 'translate(256,236) scale(0.72) translate(-256,-224)';
+else if (!studios) markTransform = 'translate(256,256) scale(1.12) translate(-256,-224)';
+const studiosY = ring ? 466 : 410;
+return {
+bgFill, frameStroke,
+frameOp: frame === 'none' ? 0 : 1,
+frameFilter: glow ? 'url(#glow)' : 'none',
+ringOp: ring ? 1 : 0,
+markTransform,
+depthOp: depth ? 1 : 0,
+topFill, botFill,
+topStroke: chevOutline ? '#FFA41B' : 'none',
+botStroke: chevOutline ? '#22B8FF' : 'none',
+markFilter: polish ? 'url(#soft2)' : (glow && !light ? 'url(#glow)' : 'none'),
+txtFilter: polish ? 'url(#soft2)' : 'none',
+studiosW: polish ? 700 : 600,
+lineH: polish ? 4 : 3,
+txtFill, txtStroke,
+txtStrokeW: outline ? 4 : 2,
+studiosOp: studios ? 1 : 0,
+studiosY, lineY: studiosY - 15,
+linesOp: lines ? 1 : 0,
+lineLeft: light ? '#141B3A' : '#22D3EE',
+lineRight: light ? '#141B3A' : '#D946EF',
+studiosFill: light ? '#141B3A' : '#EEF1FA'
+};
+}
+}
+</script>
+</body>
+</html>

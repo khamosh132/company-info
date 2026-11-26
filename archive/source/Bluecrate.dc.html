@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bluecrate logo</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 480px; height: 480px; box-sizing: border-box; background: #EAF2FF; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; font-family: 'Manrope', sans-serif">
+<svg width="150" height="150" viewBox="0 0 120 120" role="img" aria-label="Bluecrate mark">
+<path d="M60 12 L104 36 L60 60 L16 36 Z" fill="#60A5FA"></path>
+<path d="M16 36 L60 60 V108 L16 84 Z" fill="#2563EB"></path>
+<path d="M104 36 L60 60 V108 L104 84 Z" fill="#1E3A8A"></path>
+<path d="M38 24 L82 48 V64" fill="none" stroke="#EAF2FF" stroke-width="5" stroke-linejoin="round"></path>
+</svg>
+<div style="font-size: 46px; color: #0B1F4D; letter-spacing: -1px"><span style="font-weight: 800">blue</span><span style="font-weight: 500">crate</span></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":480,"height":480}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

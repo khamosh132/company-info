@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>UHK Studios logo</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@500&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 480px; height: 480px; box-sizing: border-box; background: #14213D; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px">
+<svg width="170" height="170" viewBox="0 0 120 120" role="img" aria-label="UHK Studios mark">
+<circle cx="60" cy="62" r="48" fill="none" stroke="#E9C46A" stroke-width="2.5"></circle>
+<circle cx="60" cy="62" r="42" fill="none" stroke="#E9C46A" stroke-width="1" opacity="0.5"></circle>
+<path d="M60 4 L62.5 10.5 L69 13 L62.5 15.5 L60 22 L57.5 15.5 L51 13 L57.5 10.5 Z" fill="#E9C46A"></path>
+<text x="60" y="74" text-anchor="middle" font-family="Fraunces, serif" font-weight="700" font-size="34" fill="#F8F1E3" letter-spacing="1">UHK</text>
+</svg>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 8px">
+<div style="font-family: 'Fraunces', serif; font-size: 46px; font-weight: 500; color: #F8F1E3">UHK Studios</div>
+<div style="width: 64px; height: 2px; background: #E9C46A"></div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":480,"height":480}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
