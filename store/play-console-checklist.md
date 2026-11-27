@@ -16,7 +16,7 @@ Last reviewed: November 2026.
       (paid apps or in-app purchases).
 - [ ] Contact email and phone verified.
 - [ ] Developer email set (public, e.g. `[SUPPORT EMAIL]`).
-- [ ] Website set: `https://khamosh132.github.io/uhk-studios/`.
+- [ ] Website set: `https://khamosh132.github.io/company-info/`.
 - [ ] Payments profile + merchant account set up if any app will have purchases or a
       subscription.
 

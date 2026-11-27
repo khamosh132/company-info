@@ -35,4 +35,4 @@ an app feel polished. UHK Studios is a one-person studio for now, with big plans
 
 ## Press contact
 
-[SUPPORT EMAIL] · https://khamosh132.github.io/uhk-studios/
+[SUPPORT EMAIL] · https://khamosh132.github.io/company-info/

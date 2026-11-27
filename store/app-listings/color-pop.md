@@ -34,4 +34,4 @@ Questions or ideas? [SUPPORT EMAIL]
 ```
 
 **Category:** Art & Design (or Educational)
-**Privacy policy:** https://khamosh132.github.io/uhk-studios/privacy/kids.html
+**Privacy policy:** https://khamosh132.github.io/company-info/privacy/kids.html

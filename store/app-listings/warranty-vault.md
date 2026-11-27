@@ -28,4 +28,4 @@ Questions or ideas? [SUPPORT EMAIL]
 ```
 
 **Category:** Productivity
-**Privacy policy:** https://khamosh132.github.io/uhk-studios/privacy/
+**Privacy policy:** https://khamosh132.github.io/company-info/privacy/

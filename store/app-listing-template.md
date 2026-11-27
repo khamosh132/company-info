@@ -42,8 +42,8 @@ Questions or ideas? [SUPPORT EMAIL]
 **Category:** [e.g. Educational / Productivity / Art & Design / Puzzle]
 **Tags:** [up to 5 from Google's list]
 **Contact email:** [SUPPORT EMAIL]
-**Website:** https://khamosh132.github.io/uhk-studios/
-**Privacy policy:** https://khamosh132.github.io/uhk-studios/privacy/
+**Website:** https://khamosh132.github.io/company-info/
+**Privacy policy:** https://khamosh132.github.io/company-info/privacy/
 
 ## Graphics checklist
 

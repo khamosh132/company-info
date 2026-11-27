@@ -8,10 +8,10 @@ profiles. Fill in the `[...]` placeholders.
 | Field | Value |
 |---|---|
 | Developer name | UHK Studios |
-| Website | https://khamosh132.github.io/uhk-studios/ |
+| Website | https://khamosh132.github.io/company-info/ |
 | Developer email (public) | [SUPPORT EMAIL] |
-| Privacy policy (general) | https://khamosh132.github.io/uhk-studios/privacy/ |
-| Privacy policy (kids apps) | https://khamosh132.github.io/uhk-studios/privacy/kids.html |
+| Privacy policy (general) | https://khamosh132.github.io/company-info/privacy/ |
+| Privacy policy (kids apps) | https://khamosh132.github.io/company-info/privacy/kids.html |
 | Icon | `brand/icons/play-developer-icon-512.png` |
 | Header | `store/graphics/play-developer-header-4096x2304.jpg` |
 

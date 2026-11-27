@@ -43,12 +43,12 @@ The `docs/` folder is a ready-made website. To switch it on:
 
 1. Repo **Settings → Pages**.
 2. Source: **Deploy from a branch**, branch **main**, folder **/docs** → Save.
-3. After a minute it is live at `https://khamosh132.github.io/uhk-studios/`.
+3. After a minute it is live at `https://khamosh132.github.io/company-info/`.
 
 Privacy policy links for the Play Console then look like:
 
-- General: `https://khamosh132.github.io/uhk-studios/privacy/`
-- Kids apps: `https://khamosh132.github.io/uhk-studios/privacy/kids.html`
+- General: `https://khamosh132.github.io/company-info/privacy/`
+- Kids apps: `https://khamosh132.github.io/company-info/privacy/kids.html`
 
 Search the repo for `[` placeholders (like `[CONTACT EMAIL]`) and fill them in before
 using any page publicly.

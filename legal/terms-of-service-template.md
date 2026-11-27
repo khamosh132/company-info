@@ -34,7 +34,7 @@ using the app (for example, a missed reminder), to the extent the law allows.
 
 ## 5. Privacy
 
-See our [Privacy Policy](https://khamosh132.github.io/uhk-studios/privacy/).
+See our [Privacy Policy](https://khamosh132.github.io/company-info/privacy/).
 
 ## 6. Changes
 

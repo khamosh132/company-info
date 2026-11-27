@@ -67,7 +67,7 @@ above. To ask us to delete any data linked to you, email [CONTACT EMAIL].
 ## Children
 
 Apps aimed at children follow a separate
-[Kids Privacy Policy](https://khamosh132.github.io/uhk-studios/privacy/kids.html).
+[Kids Privacy Policy](https://khamosh132.github.io/company-info/privacy/kids.html).
 Our general apps are not directed at children under 13.
 
 ## Your rights

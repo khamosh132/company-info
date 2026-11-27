@@ -36,4 +36,4 @@ Questions or ideas? [SUPPORT EMAIL]
 
 **Category:** Educational
 **Target age:** Ages 5 & under
-**Privacy policy:** https://khamosh132.github.io/uhk-studios/privacy/kids.html
+**Privacy policy:** https://khamosh132.github.io/company-info/privacy/kids.html
